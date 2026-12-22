@@ -11,7 +11,7 @@ Speech, sound effects and music inside the Unity Editor, with ElevenLabs and Sar
 ![Downloads](https://img.shields.io/github/downloads/Yokesh-4040/Voiceover-Releases/total?label=Downloads&color=blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-**[Download](https://github.com/Yokesh-4040/Voiceover-Releases/releases/latest)** &nbsp;&nbsp; **[Documentation](https://unitydev.in/voiceover/)** &nbsp;&nbsp; **[What's new](https://unitydev.in/voiceover/guide/changelog)**
+**[Download](https://github.com/Yokesh-4040/Voiceover-Releases/releases/latest)** &nbsp;&nbsp; **[Documentation](https://unitydev.in/voiceover/)** &nbsp;&nbsp; **[What's new](https://unitydev.in/voiceover/guide/changelog.html)**
 
 </div>
 
@@ -44,13 +44,13 @@ You need [Node.js](https://nodejs.org) 18 or newer. In Settings, press **Copy pr
 
 > Give each guard under NPCs a short, grumpy greeting, using voices that work on the free plan.
 
-The [agent guide](https://unitydev.in/voiceover/guide/mcp) lists all nine tools.
+The [agent guide](https://unitydev.in/voiceover/guide/mcp.html) lists all nine tools.
 
 ## Good to know
 
 - Generating audio uses credits from your own account.
 - Your API key stays on your computer and is never saved in the project.
-- Free ElevenLabs accounts can't use Voice Library voices through the API. ElevenLabs also plans to retire its default voices on December 31, 2026. [More about voices](https://unitydev.in/voiceover/guide/voices)
+- Free ElevenLabs accounts can't use Voice Library voices through the API. ElevenLabs also plans to retire its default voices on December 31, 2026. [More about voices](https://unitydev.in/voiceover/guide/voices.html)
 - The plugin only runs in the Editor, so it adds nothing to your game except the audio you make.
 
 ## Help
