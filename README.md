@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://unitydev.in/voiceover/logo.png" alt="" width="160" />
+<img src="https://unitydev.in/voiceover/icon.png" alt="" width="96" />
 
 # Voice Over Studio
 
